@@ -21,7 +21,7 @@ RUN composer install --no-interaction --no-scripts --no-autoloader
 
 # Copy the rest of the code and finish the install
 COPY . .
-RUN composer dump-autoloader --optimize
+RUN composer dump-autoload --optimize
 
 EXPOSE 9000
 CMD ["php-fpm"]
